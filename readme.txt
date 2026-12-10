@@ -4,7 +4,7 @@ Tags: rest-api, authentication, api-key, security
 Requires at least: 5.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.3.0
+Stable tag: 1.3.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -53,6 +53,9 @@ Yes, you can revoke your API key from your profile page by clicking the "Revoke 
 Yes, the plugin follows WordPress security best practices and stores API keys securely in the database.
 
 == Changelog ==
+
+= 1.3.1 =
+Confirm compatibility with WordPress 7.2
 
 = 1.3.0 =
 Bearer token is now the only supported authentication method. X-API-Key header, form-data and query parameter removed.
